@@ -114,10 +114,11 @@ ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
 •	Successful pings PC ↔ PC
-<img width="1920" height="1200" alt="Screenshot (406)" src="https://github.com/user-attachments/assets/a138cf26-f7f2-467f-8930-1403e27e2c36" />
-<img width="1920" height="1200" alt="Screenshot (407)" src="https://github.com/user-attachments/assets/639f3f8e-61fc-4586-9447-e2eb1b66159c" />
-<img width="1920" height="1200" alt="Screenshot (408)" src="https://github.com/user-attachments/assets/91a6c30b-8e5d-487c-b633-d0981f61874b" />
-<img width="1920" height="1200" alt="Screenshot (409)" src="https://github.com/user-attachments/assets/759d1e23-fb12-4255-842d-ec29a63268ad" />
+<img width="1715" height="871" alt="Screenshot 2026-12-08 154227" src="https://github.com/user-attachments/assets/40b27fc9-74cd-4aaa-8e3d-c49d559a2a9d" />
+<img width="1713" height="890" alt="Screenshot 2026-12-08 154239" src="https://github.com/user-attachments/assets/234ef2be-ffc2-4306-b1c1-e10df9d805b5" />
+<img width="1711" height="892" alt="Screenshot 2026-12-08 154252" src="https://github.com/user-attachments/assets/3c70d703-1e64-4de5-ac8d-e72dddccddec" />
+<img width="1566" height="832" alt="Screenshot 2026-12-08 154309" src="https://github.com/user-attachments/assets/27fa2514-d571-4362-bc44-5fd4439085d2" />
+
 
 
 
